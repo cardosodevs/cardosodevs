@@ -1,4 +1,4 @@
-# Oi, eu sou o GuiDev 👋
+# Oi, eu sou o Guiidev 👋
 
 Desenvolvedor focado em **FiveM**: scripts em Lua, interfaces (NUI) em React e sistemas web em Node.js.
 
