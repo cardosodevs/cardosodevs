@@ -35,12 +35,6 @@ Cuido do projeto de ponta a ponta: do servidor e do banco de dados até a tela q
 
 ---
 
-## 💼 Projetos em Destaque
-
-### 🖥️ [ScreenShare](https://github.com/cardosodevs/ScreenShare)
-
-Compartilhamento de tela direto pelo navegador, ponto a ponto com **WebRTC**. O servidor é **Node.js** puro, sem dependências externas.
-
 ---
 
 🔒 Boa parte do meu trabalho fica em repositórios privados.
